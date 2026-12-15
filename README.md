@@ -89,9 +89,10 @@ Produces an honest `failed` state for in-progress work stranded by a restart.
 npm install
 npm run typecheck
 npm test
+npm pack --dry-run
 ```
 
-The test suite uses Node's built-in test runner. CI runs type checking, tests, and package validation on every push and pull request.
+The test suite uses Node's built-in test runner. Run these checks before opening a pull request.
 
 ## Using coding assistants on this repository
 
