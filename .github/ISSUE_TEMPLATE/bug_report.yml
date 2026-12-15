@@ -1,0 +1,18 @@
+name: Bug report
+description: Report incorrect behavior
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Include input values and Node/package versions. Never include credentials.
+    validations:
+      required: true
