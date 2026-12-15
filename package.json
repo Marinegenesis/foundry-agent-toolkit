@@ -1,0 +1,18 @@
+{
+  "name": "foundry-agent-toolkit",
+  "version": "0.1.0",
+  "description": "Dependency-free primitives for human-approved AI agent queues, schedules, and token-cost accounting.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test test/*.test.js",
+    "prepare": "npm run build",
+    "prepublishOnly": "npm test"
+  },
+  "devDependencies": { "typescript": "^5.9.3" }
+}
