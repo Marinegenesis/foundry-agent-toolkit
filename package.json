@@ -2,13 +2,23 @@
   "name": "foundry-agent-toolkit",
   "version": "0.1.0",
   "description": "Dependency-free primitives for human-approved AI agent queues, schedules, and token-cost accounting.",
+  "keywords": ["ai-agents", "scheduler", "task-queue", "llm", "cost-tracking", "human-in-the-loop"],
   "license": "MIT",
+  "author": "Marinegenesis",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
   "engines": { "node": ">=20" },
   "scripts": {
-    "build": "tsc -p tsconfig.json",
+    "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\"",
+    "build": "npm run clean && tsc -p tsconfig.json",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "test": "npm run build && node --test test/*.test.js",
     "prepare": "npm run build",
